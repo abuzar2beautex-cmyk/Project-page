@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautex Industries - Our Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #e0f7fa;
+      background-size: 600% 600%;
+      
+      color: #333;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+      padding: 10rem 2rem 12rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 4.5rem;
+      margin-bottom: 0.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    header p {
+      position: relative;
+      z-index: 1;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      row-gap: 6rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease, scale 0.3s ease, background 0.3s ease;
+      position: relative;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, scale 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      background: #f9f9f9;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card:hover img {
+      transform: scale(1.2);
+    }
+
+    .card img {
+      transition: transform 0.3s ease;
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      transition: background 0.3s ease, transform 0.3s ease;
+      position: relative;
+      padding: 1rem;
+    }
+
+    .card-body h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .card-body p {
+      margin: 0.25rem 0;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    footer {
+      background: #f0f0f0;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .morphing-circle {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 325px;
+      height: 325px;
+      background: radial-gradient(circle, rgba(144, 238, 144, 0.6), rgba(200, 255, 200, 0.5));
+      animation: morph 16s ease-in-out infinite;
+      z-index: 0;
+    }
+
+    @keyframes morph {
+  0%   { border-radius: 50%; transform: rotate(0deg) scale(1); }
+  10%  { border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%; transform: rotate(5deg) scale(1.1, 0.95); }
+  20%  { border-radius: 42% 58% 48% 52% / 60% 40% 60% 40%; transform: rotate(15deg) scale(1.1, 0.95); }
+  30%  { border-radius: 30% 70% 70% 30% / 60% 40% 30% 70%; transform: rotate(10deg) scale(1.2, 0.9); }
+  40%  { border-radius: 65% 35% 45% 55% / 45% 55% 65% 35%; transform: rotate(-10deg) scale(1.1, 1); }
+  50%  { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; transform: rotate(8deg) scale(1.15, 1); }
+  60%  { border-radius: 55% 45% 55% 45% / 55% 45% 55% 45%; transform: rotate(-8deg) scale(1.25, 0.95); }
+  70%  { border-radius: 40% 60% 60% 40% / 70% 30% 30% 70%; transform: rotate(5deg) scale(1.1, 0.9); }
+  80%  { border-radius: 35% 65% 65% 35% / 60% 40% 35% 65%; transform: rotate(-5deg) scale(1.2, 1); }
+  90%  { border-radius: 45% 55% 55% 45% / 45% 55% 55% 45%; transform: rotate(0deg) scale(1.05, 1); }
+  100% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+}
+  10%  { border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%; transform: rotate(5deg) scale(1.1, 0.95); }
+  20%  { border-radius: 40% 60% 60% 40% / 60% 40% 70% 30%; transform: rotate(-5deg) scale(1.2, 0.85); }
+  30%  { border-radius: 65% 35% 45% 55% / 45% 55% 65% 35%; transform: rotate(10deg) scale(1.15, 0.9); }
+  40%  { border-radius: 50% 50% 40% 60% / 50% 50% 60% 40%; transform: rotate(-10deg) scale(1.05, 0.95); }
+  50%  { border-radius: 60% 40% 50% 50% / 60% 40% 50% 50%; transform: rotate(8deg) scale(1.1, 1); }
+  60%  { border-radius: 45% 55% 55% 45% / 40% 60% 60% 40%; transform: rotate(-8deg) scale(1.2, 0.9); }
+  70%  { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; transform: rotate(0deg) scale(1); }
+  80%  { border-radius: 35% 65% 65% 35% / 60% 40% 35% 65%; transform: rotate(5deg) scale(1.1, 0.95); }
+  90%  { border-radius: 55% 45% 45% 55% / 45% 55% 55% 45%; transform: rotate(-5deg) scale(1.05, 0.98); }
+  100% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+}
+  20%  { border-radius: 42% 58% 48% 52% / 60% 40% 60% 40%; transform: rotate(15deg) scale(1.1, 0.95); }
+  40%  { border-radius: 55% 45% 60% 40% / 35% 65% 40% 60%; transform: rotate(-10deg) scale(1.2, 0.85); }
+  60%  { border-radius: 40% 60% 55% 45% / 70% 30% 65% 35%; transform: rotate(10deg) scale(1.15, 0.9); }
+  80%  { border-radius: 50% 50% 45% 55% / 60% 40% 35% 65%; transform: rotate(-5deg) scale(1.05, 0.95); }
+  100% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+}
+  33%  { border-radius: 40% 60% 60% 40%; transform: rotate(20deg) scale(1.1, 0.9); }
+  66%  { border-radius: 50% / 35%; transform: rotate(-15deg) scale(1.2, 0.8); }
+  100% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+}
+  20%  { border-radius: 10% / 90%; transform: scale(1.1) translate(20px, -10px); }
+  40%  { border-radius: 0%; transform: scale(1.4, 1); } /* window shape */
+  60%  { border-radius: 0% 100% 100% 0%; transform: scale(2, 0.3) rotate(-5deg); } /* removed airplane shape */ transform: scale(1.4, 1); } /* window shape */
+  60%  { border-radius: 0%; transform: scale(2.5, 0.2); } /* plane shape */
+  80%  { border-radius: 20% / 70%; transform: scale(1.1) translate(-15px, 5px); }
+  100% { border-radius: 50%; transform: scale(1) translate(0, 0); }
+}
+  20%  { border-radius: 10% / 90%; transform: scale(1.1) translate(20px, -10px); }
+  40%  { border-radius: 0%; transform: scale(1.4, 1); } /* window shape */
+  60%  { border-radius: 0%; transform: scale(1.2, 1.5); }
+  80%  { border-radius: 20% / 70%; transform: scale(1.1) translate(-15px, 5px); }
+  100% { border-radius: 50%; transform: scale(1) translate(0, 0); }
+}
+  20%  { border-radius: 10% / 50%; transform: scale(1.2) translate(10px, -10px); }
+  40%  { border-radius: 10% / 90%; transform: scale(1.3) translate(-20px, 10px); }
+  50%  { border-radius: 0%; transform: scale(1.4, 1) translate(0, 0); } /* window shape */
+  60%  { border-radius: 5% / 80%; transform: scale(1.4, 1) translate(0, 0); }
+  70%  { border-radius: 30% 70% 70% 30%; transform: scale(1.3) translate(15px, -5px); }
+  90%  { border-radius: 45% 55% 55% 45%; transform: scale(1.1) translate(5px, -10px); }
+  100% { border-radius: 50%; transform: scale(1) translate(0, 0); }
+}
+  10%  { border-radius: 40% 60% 60% 40%; transform: scale(1.2) translate(10px, -10px) rotate(5deg); }
+  20%  { border-radius: 70% 30% 40% 60%; transform: scale(1.3) translate(-15px, 15px) rotate(-3deg); }
+  30%  { border-radius: 30% 70% 70% 30%; transform: scale(1.2) translate(20px, 5px) rotate(6deg); }
+  40%  { border-radius: 60% 40% 30% 70%; transform: scale(1.35) translate(-20px, -10px) rotate(-6deg); }
+  50%  { border-radius: 50% 50% 50% 50%; transform: scale(1.25) translate(10px, 10px) rotate(3deg); }
+  60%  { border-radius: 65% 35% 55% 45%; transform: scale(1.3) translate(-10px, -15px) rotate(-4deg); }
+  70%  { border-radius: 40% 60% 60% 40%; transform: scale(1.2) translate(15px, -5px) rotate(5deg); }
+  80%  { border-radius: 35% 65% 65% 35%; transform: scale(1.25) translate(-5px, 15px) rotate(-3deg); }
+  90%  { border-radius: 45% 55% 55% 45%; transform: scale(1.1) translate(5px, -10px) rotate(2deg); }
+  100% { border-radius: 60% 40% 50% 50%; transform: scale(1) translate(0, 0); }
+}
+      20%  { border-radius: 40% 60% 70% 30%; transform: scale(1.2) translate(10px, -10px); }
+      40%  { border-radius: 70% 30% 40% 60%; transform: scale(1.3) translate(-10px, 10px); }
+      60%  { border-radius: 30% 70% 60% 40%; transform: scale(1.1) translate(15px, -5px); }
+      80%  { border-radius: 50% 50% 30% 70%; transform: scale(1.25) translate(-15px, 5px); }
+      100% { border-radius: 60% 40% 50% 50%; transform: scale(1) translate(0, 0); }
+    }
+      25%  { border-radius: 40% 60% 70% 30%; transform: scale(1.1); }
+      50%  { border-radius: 70% 30% 40% 60%; transform: scale(1.2); }
+      75%  { border-radius: 30% 70% 60% 40%; transform: scale(1.1); }
+      100% { border-radius: 60% 40% 50% 50%; transform: scale(1); }
+    }
+      @keyframes takeoff {
+  0%   { transform: translateX(0); opacity: 0; }
+  10%  { opacity: 1; }
+  100% { transform: translateX(150vw); opacity: 0; }
+}
+      20% { opacity: 1; }
+      100% { transform: translateX(120vw); opacity: 0; }
+    }
+  .card.expanded {
+  transform: scale(1.1);
+  z-index: 100;
+  position: relative;
+}
+@keyframes backgroundShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.background-shapes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.background-shapes span {
+  position: absolute;
+  display: block;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.05);
+  animation: float 30s linear infinite;
+  border-radius: 50%;
+  mix-blend-mode: overlay;
+}
+
+.background-shapes span:nth-child(1) {
+  top: 20%;
+  left: 10%;
+}
+.background-shapes span:nth-child(2) {
+  top: 60%;
+  left: 70%;
+}
+.background-shapes span:nth-child(3) {
+  top: 80%;
+  left: 30%;
+  width: 200px;
+  height: 200px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(180deg); }
+  100% { transform: translateY(0) rotate(360deg); }
+}
+.card:hover::after {
+      content: "View Project";
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      border-radius: 5px;
+    }
+
+
+
+
+.dark-mode header {
+  background: linear-gradient(135deg, #333, #444);
+  color: #eee;
+}
+
+.dark-mode .card {
+  background: #333;
+  color: #fff;
+}
+
+.dark-mode footer {
+  background: #111;
+  color: #aaa;
+}
+
+display: block;
+  z-index: 1;
+    body {
+      background: #e0f7fa;
+      background-size: 600% 600%;
+      color: #333;
+    }
+    .company-characteristics {
+      padding: 4rem 2rem;
+      background: #ffffff;
+      text-align: center;
+    }
+    .company-characteristics h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+    .company-characteristics p.description {
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      font-size: 1.1rem;
+      color: #555;
+    }
+    .company-characteristics .traits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .company-characteristics .trait {
+      flex: 1 1 250px;
+      padding: 1.5rem;
+      background: #f1f8f9;
+      border-radius: 10px;
+    }
+    .company-characteristics .trait h3 {
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+    .company-characteristics .trait h3 img {
+      width: 24px;
+      height: 24px;
+    }
+    .company-characteristics .trait p {
+      font-size: 0.95rem;
+    }
+</style>
+</head>
+<div class="background-shapes">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span class="shape-star"></span>
+  </div>
+<span class="shape-star"></span>
+  <header>
+    <div class="morphing-circle"></div>
+    <div class="morphing-circle"></div>
+    
+    <h1 style="position: absolute; top: 100px; left: 60px; z-index: 2; color: #fff; mix-blend-mode: difference;">Beautex Industries <br><span style='font-size: 1.2rem; font-weight: normal;'>Explore our Projects and Latest work</span></h1>
+    <img id="plane" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Airplane_silhouette.png/200px-Airplane_silhouette.png" 
+     alt="Plane"
+     style="position: absolute; top: 60px; left: -100px; width: 100px; z-index: 10;
+            animation: takeoff 6s ease-out 2s forwards;">
+</header>
+
+  <div class="grid">
+    <!-- Project Card Template -->
+    <div class="card">
+      <img src="https://www.lnagpalbuilders.com/static/media/bhagyrati-sadan-day.d9309a135c0c6dab2be7.jpg" alt="Bhagirathi">
+      <div class="card-body">
+        <h3>Bhagirathi Sadan</h3>
+        <p>Location: Khar, Mumbai</p>
+        <p>Client: L Nagpal Builders</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://newprojects.99acres.com/projects/a_p_properties_mumbai_south/ap_nutex/images/9os64wz_1695040330_446173104_optOrig.jpg" alt="Neutex">
+      <div class="card-body">
+        <h3>Neutex</h3>
+        <p>Location:Santacruz, Mumbai</p>
+        <p>Client: IMK BUILDcon</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://da-realty.com/assets/img/introducing-cassias-image.webp" alt="Project 3">
+      <div class="card-body">
+        <h3>Cassais</h3>
+        <p>Location: Bandra, Mumbaii</p>
+        <p>Client: D&A Builders</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nonSq16WzwpBkIz6EKQhgxphIBSYbXt3Vq294b1ZljP4gqOscL5Iv9rfsD3qQQ-Ph4W0w5cu6PI5thLKoSjTup4jl1acAZocbj7BUR8GvtmVln1Zy-n8D5FdhtmsSi4eSU6COY58Q=s680-w680-h510-rw" alt="Project 4">
+      <div class="card-body">
+        <h3>Enso Sanza</h3>
+        <p>Location: Kandivali, Mumbai</p>
+        <p>Client: Kukreja Builders
+</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://www.indiapropertyline.com/buildingImages/28547/1.webp?preset=rem2" alt="Project 5">
+      <div class="card-body">
+        <h3>Windermare</h3>
+        <p>Location: Santacruz, Mumbai </p>
+        <p>Client: A P Realty</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiRQGd0tOBn_wGKzK1goO6nFkvSxpBhkbHWA&s" alt="Project 6">
+      <div class="card-body">
+        <h3>Monarch</h3>
+        <p>Location: Santacruz, Mumbai</p>
+        <p>Client: IMK Builicon</p>
+      </div>
+    </div>
+
+   <div class="card">
+      <img src="https://heerproperties.com/wp-content/uploads/2025/05/building-elevation-kukreja-complex-bhnadup-west-mumbai-maharashtra-set-3.jpg" alt="Project 7">
+      <div class="card-body">
+        <h3> Kukreja Sidhant </h3>
+        <p>Location: Bhandup, Mumbai </p>
+        <p>Client: Kukrejha Builder  </p>
+      </div>
+    </div>
+  </div>
+  
+
+    <section class="company-characteristics">
+    <h2>Our Capabilities & Capacity</h2>
+    <p class="description">
+      At Beautex Industries, we blend innovation with functionality to deliver standout architectural solutions. Our projects reflect precision, passion, and purpose.
+    </p>
+    <div class="traits">
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Founded">1963</h3>
+        <p>Founded.</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png" alt="Certified">ISO 9001</h3>
+        <p>Certified</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Offices">11</h3>
+        <p>Factories and Offices.</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/1946/1946429.png" alt="Team">200+</h3>
+        <p>Family strength.</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/1973/1973853.png" alt="Projects">12000+</h3>
+        <p>Projects Executed.</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/2910/2910795.png" alt="Capacity">5 Lakh+</h3>
+        <p>Annual Production Capacity</p>
+      </div>
+      <div class="trait">
+        <h3><img src="https://cdn-icons-png.flaticon.com/512/7541/7541729.png" alt="Windows">3M+</h3>
+        <p>Windows Installed</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Beautex Industries Pvt. Ltd. All rights reserved.
+  </footer>
+<script>
+  document.querySelectorAll('.card').forEach((card, index) => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('expanded');
+      const title = card.querySelector('h3').textContent;
+      const location = card.querySelectorAll('p')[0].textContent;
+      const client = card.querySelectorAll('p')[1].textContent;
+
+      const projectImages = [
+  [
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.52.25.jpeg?updatedAt=1751279255918',
+    'https://www.mumbaipropertyexchange.com/images/builders/projects/29213/main.webp?width=750&height=410&mode=crop'
+  ],
+  [
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.56.15.jpeg?updatedAt=1751280053330',
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.56.15%20(1).jpeg?updatedAt=1751280053752'
+  ],
+  [
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.53.46.jpeg?updatedAt=1751279428689',
+    'https://www.indiapropertyline.com/buildingImages/7520/48.webp'
+  ],
+  [
+    'https://downloadbrochures.com/master_images/Enso%20Sanza/WhatsApp%20Image%202024-12-10%20at%203.54.35%20PM%20(1).jpeg',
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.48.45.jpeg?updatedAt=1751278971066'
+  ],
+  [
+    'https://www.mumbaipropertyexchange.com/images/builders/projects/28388/28388-main.webp?height=217&width=245&mode=crop&anchor=topcenter',
+    'https://jll-global-gdim-res.cloudinary.com/image/upload/v1708423290/IN/Horizon/Resi/PROD/JLL_Mumbai_Zenith%20Windermere_9896_EXT_1.jpg'
+  ],
+  [
+    'https://lh3.googleusercontent.com/gnWNDlH1nAB_zRXjWYQ-Za-UAFWsKouOYvl7Uq1wwNymoy1-XEC9GCPHapKTO-S_pvf5Qm67pjSM3U1ANSfXsU0P4Eco0n45=w3840-h3840-c-rw-v3',
+    'https://urbanspacerealty.in/listing/images/uploads/projects/WhatsApp%20Image%202022-11-27%20at%2012.04.47%20PM.jpeg'
+  ],
+  [
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.55.10.jpeg?updatedAt=1751279576254',
+    'https://ik.imagekit.io/7bwnd3ezh/WhatsApp%20Image%202025-06-30%20at%2014.48.12.jpeg?updatedAt=1751278723394'
+  ]
+];
+const imageUrls = projectImages[index];
+
+      const popup = window.open('', 'projectDetails', 'width=900,height=800');
+      popup.document.write(`
+        <html>
+        <head><title>${title}</title>
+        <style>
+          body { font-family: sans-serif; background: #fff; padding: 1rem; }
+          h2 { margin-top: 0; }
+          img { width: 100%; max-width: 250px; margin: 0.5rem; }
+        </style>
+        </head>
+        <body>
+          <h2>${title}</h2>
+          <p>${location}</p>
+          <p>${client}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <img src="${imageUrls[0]}" alt="Project Image 1">
+            <img src="${imageUrls[1]}" alt="Project Image 2">
+          </div>
+        </body>
+        </html>
+      `);
+    });
+  });
+</script>
+
+</html>
